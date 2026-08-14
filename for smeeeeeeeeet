@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>For Smit — Sorry ❤️🐼</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg1:#fff7fb; /* pastel pink */
+      --bg2:#f6fff9; /* pastel mint */
+      --accent:#e76b71; /* warm red */
+      --muted:#7b6a9e; /* soft lavender */
+      --card:#ffffffcc;
+      --soft:#ffeef0;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;}
+    body{
+      background: linear-gradient(135deg,var(--bg1),var(--bg2));
+      display:flex;align-items:center;justify-content:center;padding:28px;
+      color:#2b2b2b;
+    }
+
+    .card{
+      width:100%;max-width:980px;background:var(--card);border-radius:20px;
+      box-shadow:0 18px 45px rgba(120,90,120,0.12);padding:26px;position:relative;overflow:hidden;
+    }
+
+    header.top{text-align:center;margin-bottom:14px;}
+    .sorry{
+      font-weight:800;font-size:56px;letter-spacing:4px;color:var(--accent);
+      background:linear-gradient(90deg,#ff9aa2,#e76b71);-webkit-background-clip:text;background-clip:text;color:transparent;
+      margin:0;
+    }
+    .sub{color:var(--muted);margin-top:6px;font-weight:600}
+
+    .content{display:grid;grid-template-columns:1fr 360px;gap:18px;align-items:start}
+    @media (max-width:860px){ .content{grid-template-columns:1fr; } }
+
+    .left{
+      padding:14px;border-radius:14px;background:linear-gradient(180deg,rgba(255,250,250,0.8),rgba(255,255,255,0.7));
+      box-shadow:inset 0 1px 0 rgba(255,255,255,0.6);
+    }
+
+    .message{line-height:1.65;font-size:17px;color:#3b2b3a}
+    .message strong{color:var(--accent);font-weight:700}
+
+    .panda-gallery{
+      margin-top:14px;display:flex;flex-wrap:wrap;gap:10px;
+    }
+    .panda{
+      min-width:80px;background:linear-gradient(180deg,#fff,#fff7fb);
+      border-radius:12px;padding:8px;text-align:center;font-size:34px;box-shadow:0 10px 22px rgba(231,107,113,0.06);
+      transform-origin:center;animation:float 5.5s ease-in-out infinite;
+    }
+    .panda h4{margin:6px 0 0 0;font-size:12px;color:#7b2b2b;font-weight:600}
+
+    @keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-8px)}100%{transform:translateY(0)}}
+
+    .right {
+      padding:18px;border-radius:14px;background:linear-gradient(180deg,#fbfcff,#fffafd);border:1px solid rgba(120,90,120,0.04);
+      display:flex;flex-direction:column;gap:12px;align-items:center;
+    }
+
+    .big-hearts{font-size:28px;margin-bottom:8px}
+    .buttons{display:flex;gap:12px;width:100%;flex-direction:column}
+    .btn{
+      width:100%;padding:12px 14px;border-radius:12px;border:none;font-weight:700;font-size:16px;cursor:pointer;
+      display:inline-flex;align-items:center;justify-content:center;gap:8px;
+      box-shadow:0 10px 20px rgba(120,60,80,0.08);
+    }
+
+    .btn-forgive{background:linear-gradient(90deg,#ffd7da,#ffb6c1);color:#7b1f28}
+    .btn-disabled-wrap{position:relative}
+    .btn-no{background:#fff;border:2px dashed rgba(123,90,130,0.12);color:rgba(80,50,80,0.7);cursor:not-allowed}
+    .btn-no[aria-disabled="true"]{opacity:0.9}
+
+    .tiny-note{font-size:13px;color:#8b6a73;text-align:center}
+
+    .result{
+      margin-top:6px;padding:12px 14px;border-radius:10px;background:linear-gradient(180deg,#fff8fa,#fff);width:100%;
+      min-height:72px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:15px;color:#5b3440;border:1px solid rgba(231,107,113,0.06)
+    }
+
+    /* floating hearts */
+    .heart {
+      position:absolute;font-size:20px;pointer-events:none;animation:rise 6s linear infinite;opacity:0.95;
+    }
+    @keyframes rise{0%{transform:translateY(25vh) scale(.8);opacity:0}10%{opacity:1}100%{transform:translateY(-35vh) scale(1.4);opacity:0}}
+
+    .confetti-piece{position:absolute;width:8px;height:12px;opacity:0.95;transform-origin:center}
+
+    footer{margin-top:12px;text-align:center;color:#8b6a73;font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="card" aria-live="polite">
+    <header class="top">
+      <h1 class="sorry">SORRY</h1>
+      <div class="sub">— For Smit, with the softest heart ❤️🐼</div>
+    </header>
+
+    <div class="content">
+      <div class="left">
+        <div class="message">
+          <p>Hey Smit 💕 —</p>
+          <p>I'm so sorry. For the little fights, for the stubborn moments, for when I make you roll your eyes — I love you more than all those tiny arguments put together. You can be adorably annoying, and yes, I secretly love being "suffered" by you because every moment with you is a sweet, messy, perfect story I never want to stop.</p>
+          <p><strong>I want to be with you forever.</strong> I want more cozy mornings, more cute disagreements that end in hugs, more panda cuddles, more silly fights that turn into giggles. Forgive me, Smit — I'll keep trying to be softer, kinder, and make you feel how precious you are. 🥹🐼❤️</p>
+          <p style="margin:0;font-weight:700">All my heart, always — <span style="font-family:Great Vibes, cursive;font-size:20px;color:var(--accent)">your forever</span></p>
+
+          <div class="panda-gallery" aria-hidden="true">
+            <div class="panda">🐼<h4>soft snuggle</h4></div>
+            <div class="panda">🐼<h4>tiny mischief</h4></div>
+            <div class="panda">🐼<h4>cute fight</h4></div>
+            <div class="panda">🐼<h4>sweet peace</h4></div>
+            <div class="panda">🐼<h4>big hug</h4></div>
+            <div class="panda">🐼<h4>forever us</h4></div>
+            <div class="panda">🐼<h4>always</h4></div>
+            <div class="panda">🐼<h4>kiss</h4></div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="right" role="complementary">
+        <div class="big-hearts">❤️ ❤️ ❤️ 😘 🐼</div>
+        <div class="tiny-note">Choose one, Smit — but only one is the real, soft truth 😉</div>
+
+        <div class="buttons" role="group" aria-label="forgiveness choices">
+          <button id="forgiveBtn" class="btn btn-forgive" aria-pressed="false">I forgive you 💖</button>
+
+          <!-- visually disabled real button inside a wrapper that captures clicks -->
+          <div class="btn-disabled-wrap" id="noWrap">
+            <button id="noBtn" class="btn btn-no" aria-disabled="true" disabled>I won't forgive you ❌</button>
+            <!-- capture clicks on the wrapper to show the sweet note even though the button is disabled -->
+            <div style="position:absolute;inset:0;border-radius:12px;" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div id="result" class="result" aria-live="polite">
+          <div>
+            Tap "I forgive you" to light up the room ✨
+            <div style="font-size:12px;color:#b06b72;margin-top:6px">(Or pretend to be stubborn — I'll still love you)</div>
+          </div>
+        </div>
+
+        <div style="width:100%;display:flex;gap:8px;margin-top:8px">
+          <button id="heartsBtn" class="btn" style="flex:1;background:linear-gradient(90deg,#e0f7ff,#dff3ff);color:#2a5b6b">Shower hearts ❤️</button>
+          <button id="calmBtn" class="btn" style="flex:1;background:linear-gradient(90deg,#fff2e6,#fff6f2);color:#7b423b">Gentle tune 🎶</button>
+        </div>
+      </aside>
+    </div>
+
+    <footer>To Smit: you are my favorite kind of chaos — the one I never want to lose. Lots of pandas & kisses. 🐼😘</footer>
+  </div>
+
+  <script>
+    // Helpers
+    const card = document.querySelector('.card');
+    const forgiveBtn = document.getElementById('forgiveBtn');
+    const noWrap = document.getElementById('noWrap');
+    const noBtn = document.getElementById('noBtn');
+    const result = document.getElementById('result');
+    const heartsBtn = document.getElementById('heartsBtn');
+    const calmBtn = document.getElementById('calmBtn');
+
+    // spawn floating hearts
+    function spawnHeart(xPercent){
+      const heart = document.createElement('div');
+      heart.className = 'heart';
+      heart.style.left = (xPercent !== undefined ? xPercent : (10 + Math.random()*80)) + '%';
+      heart.style.top = (70 + Math.random()*18) + '%';
+      const sizes = [18,22,26,30,36];
+      heart.style.fontSize = sizes[Math.floor(Math.random()*sizes.length)] + 'px';
+      heart.textContent = ['❤️','💖','💕','💘','💝'][Math.floor(Math.random()*5)];
+      heart.style.animationDuration = (4 + Math.random()*4) + 's';
+      card.appendChild(heart);
+      setTimeout(()=>heart.remove(),9000);
+    }
+
+    let heartInterval;
+    heartsBtn.addEventListener('click', ()=>{
+      if(heartInterval){ clearInterval(heartInterval); heartInterval=null; heartsBtn.textContent='Shower hearts ❤️'; }
+      else {
+        for(let i=0;i<14;i++) spawnHeart();
+        heartInterval = setInterval(()=>spawnHeart(),280);
+        heartsBtn.textContent='Stop hearts ❌';
+      }
+    });
+
+    // Confetti simple
+    function burstConfetti(){
+      const colors = ['#ffd3da','#fef3c7','#d6f7e7','#e8daff','#ffd6e0'];
+      for(let i=0;i<40;i++){
+        const c = document.createElement('div');
+        c.className='confetti-piece';
+        c.style.left = (20 + Math.random()*60) + '%';
+        c.style.top = (10 + Math.random()*20) + '%';
+        c.style.background = colors[Math.floor(Math.random()*colors.length)];
+        c.style.transform = 'rotate(' + (Math.random()*360) + 'deg)';
+        c.style.width = (6 + Math.random()*10) + 'px';
+        c.style.height = (8 + Math.random()*12) + 'px';
+        c.style.borderRadius = '2px';
+        c.style.zIndex = 120;
+        c.style.transition = 'transform 1200ms ease-out, opacity 1200ms ease-out';
+        card.appendChild(c);
+        setTimeout(()=>{
+          c.style.transform = 'translateY(-260px) rotate(' + (Math.random()*720 - 360) + 'deg) translateX(' + (Math.random()*200-100) + 'px)';
+          c.style.opacity = '0';
+        },20);
+        setTimeout(()=>c.remove(),1400);
+      }
+    }
+
+    // Forgive click: celebration + message
+    forgiveBtn.addEventListener('click', ()=>{
+      forgiveBtn.setAttribute('aria-pressed','true');
+      result.innerHTML = '<div style="font-weight:700;font-size:16px">You forgave me, Smit! 🥹💖<div style="font-size:14px;margin-top:6px">I promise more hugs, more pandas, and fewer stubborn moments. I won\\'t make you sad — smile please 😊</div></div>';
+      burstConfetti();
+      for(let i=0;i<12;i++) setTimeout(()=>spawnHeart(20 + Math.random()*60), i*120);
+    });
+
+    // "I won't forgive you" should look disabled but still show a sweet note when the wrapper is clicked.
+    noWrap.addEventListener('click', (e)=>{
+      // ignore direct clicks on the real disabled button for accessibility — wrapper handles it
+      result.innerHTML = '<div style="font-weight:700;color:#8b4350">I won\\'t make you sad — smile please 😌💗<div style="font-size:13px;margin-top:6px;color:#7b5560">Even when you pretend to be stubborn, I only want to see you happy.</div></div>';
+      // playful small heart burst
+      for(let i=0;i<6;i++) setTimeout(()=>spawnHeart(20 + Math.random()*60), i*90);
+    });
+
+    // gentle tune
+    calmBtn.addEventListener('click', async ()=>{
+      try{
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        const audioCtx = new AudioCtx();
+        const now = audioCtx.currentTime;
+        function play(freq, dur, type='sine'){
+          const o = audioCtx.createOscillator();
+          const g = audioCtx.createGain();
+          o.type = type;
+          o.frequency.setValueAtTime(freq, now);
+          g.gain.setValueAtTime(0.09, now);
+          g.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+          o.connect(g).connect(audioCtx.destination);
+          o.start(now);
+          o.stop(now + dur + 0.02);
+        }
+        play(660,0.8,'sine'); setTimeout(()=>play(520,0.7,'triangle'),220); setTimeout(()=>play(440,0.6,'sine'),420);
+      }catch(e){ console.warn('audio blocked', e) }
+    });
+
+    // Small accessibility announcement on load
+    window.addEventListener('load', ()=>{
+      const live = document.createElement('div');
+      live.setAttribute('aria-hidden','false');
+      live.style.position='absolute';live.style.left='-9999px';
+      live.textContent = 'A pastel apology full of pandas and hearts for Smit is ready.';
+      document.body.appendChild(live);
+      setTimeout(()=>live.remove(),3500);
+    });
+  </script>
+</body>
+</html>
